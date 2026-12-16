@@ -9,7 +9,7 @@ kotlinx-datetime = "0.8.0"
 kotlinx-serialization = "1.13.0"
 
 aws-kotlin = "1.9.46"
-arrow = "2.3.0.1"
+arrow = "2.4.0"
 
 slf4j = "2.0.20"
 logback = "1.6.8"
